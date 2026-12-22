@@ -1,0 +1,94 @@
+{
+  "evolution_edges": [
+    {
+      "id": "evo_1",
+      "pre_id": "region_1",
+      "post_id": "region_2",
+      "evolution_type": "expanded",
+      "iou": 0.301,
+      "area_ratio": 3.3178
+    },
+    {
+      "id": "evo_2",
+      "pre_id": "region_2",
+      "post_id": "region_3",
+      "evolution_type": "transitioned_to",
+      "iou": 0.7729,
+      "from_label": "farmland",
+      "to_label": "water body"
+    },
+    {
+      "id": "evo_3",
+      "pre_id": "region_3",
+      "post_id": "region_4",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_4",
+      "pre_id": "region_4",
+      "post_id": "region_5",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_5",
+      "pre_id": "region_5",
+      "post_id": "region_6",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_6",
+      "pre_id": "region_6",
+      "post_id": "region_7",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_7",
+      "pre_id": "region_7",
+      "post_id": "region_8",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_8",
+      "pre_id": "region_8",
+      "post_id": "region_9",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_9",
+      "pre_id": "region_9",
+      "post_id": "region_10",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Minor-damage"
+    },
+    {
+      "id": "evo_10",
+      "pre_id": null,
+      "post_id": "region_1",
+      "evolution_type": "appeared",
+      "iou": 0.0,
+      "overlap_ratio": 0.0082
+    }
+  ],
+  "metadata": {
+    "total_edges": 10,
+    "count_by_type": {
+      "maintained": 7,
+      "transitioned_to": 1,
+      "appeared": 1,
+      "expanded": 1
+    }
+  }
+}

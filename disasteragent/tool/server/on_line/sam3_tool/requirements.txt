@@ -1,0 +1,23 @@
+# Python 3.12; inference and HTTP dependencies only.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+numpy==1.26.4
+Pillow>=10
+timm>=1.0.17
+einops>=0.8
+ftfy==6.1.1
+regex
+iopath>=0.1.10
+huggingface_hub
+tqdm
+typing_extensions
+setuptools>=61,<81
+pycocotools>=2.0.10
+opencv-python-headless==4.11.0.86
+decord==0.6.0
+psutil
+scipy
+fastapi==0.115.12
+uvicorn==0.34.3
+pydantic==2.11.7

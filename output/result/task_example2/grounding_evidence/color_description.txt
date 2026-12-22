@@ -1,0 +1,1 @@
+Brown bounding boxes represent minor-damaged buildings.

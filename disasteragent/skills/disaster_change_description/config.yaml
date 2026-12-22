@@ -1,0 +1,47 @@
+# ==========================================
+# Skill: Disaster change description
+# ==========================================
+name: disaster_change_description
+description: "By comparing the remote sensing images before and after the disaster, identify the changes in ground objects and generate a disaster caption."
+
+# ==================== Perception ====================
+perception:
+  # Concepts for open-vocabulary segmentation.
+  concepts:
+    - forest or vegetation
+    - water body
+    - farmland
+    - road
+
+  # Evolution edge settings
+  evolution_min_iou: 0.3
+  evolution_top_k: 1
+
+# ==================== Evidence retrieval ====================
+evidence:
+  # Enable each evidence source independently.
+  enable_experience: false     # Experience evidence from a search over precomputed embeddings
+  enable_grounding: true      # Visual grounding evidence from annotated images generated at runtime
+  enable_changing: true       # Semantic change evidence from reasoning and verification at runtime
+
+  # RAG settings for experience evidence
+  rag:
+    api_url: "http://localhost:8008"  # RAG service URL
+    top_k: 3                          # Number of cases to retrieve
+    timeout: 30                       # Request timeout in seconds
+
+  # Reasoning and verification settings for semantic change evidence
+  semantic_change:
+    max_claims: 10                    # Maximum number of claims
+    confidence_threshold: 0.7         # Minimum confidence for verified claims
+
+# ==================== Generation ====================
+# Generate only the disaster description in a single stage.
+generation:
+  output_stages:
+    - name: caption
+      prompt_section: "generation"    # Use the # Generation section in prompt.md.
+      experience_fields:
+        include_description: false
+        include_advice: false         # This task does not require recovery advice.
+      output_key: "caption"

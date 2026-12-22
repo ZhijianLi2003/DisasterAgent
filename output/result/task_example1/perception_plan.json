@@ -1,0 +1,121 @@
+{
+  "plan": [
+    {
+      "step": 1,
+      "tool": "create_stpg",
+      "args": {
+        "pre_image_path": "data/beriut_explosion_pre_7.png",
+        "post_image_path": "data/beriut_explosion_post_7.png"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "spatial_perception",
+      "args": {
+        "image_path": "data/beriut_explosion_pre_7.png",
+        "phase": "pre",
+        "stpg": "$step_1",
+        "concepts": [
+          "forest or vegetation",
+          "water body",
+          "farmland"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "tool": "spatial_perception",
+      "args": {
+        "image_path": "data/beriut_explosion_post_7.png",
+        "phase": "post",
+        "stpg": "$step_2",
+        "concepts": [
+          "forest or vegetation",
+          "water body",
+          "farmland"
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "tool": "building_assess",
+      "args": {
+        "pre_image_path": "data/beriut_explosion_pre_7.png",
+        "post_image_path": "data/beriut_explosion_post_7.png",
+        "stpg": "$step_3",
+        "damage_scale": "3-level"
+      }
+    },
+    {
+      "step": 5,
+      "tool": "road_damage_analysis",
+      "args": {
+        "pre_image_path": "data/beriut_explosion_pre_7.png",
+        "post_image_path": "data/beriut_explosion_post_7.png",
+        "stpg": "$step_4"
+      }
+    },
+    {
+      "step": 6,
+      "tool": "temporal_change_perception",
+      "args": {
+        "stpg": "$step_5",
+        "min_iou": null,
+        "top_k": null
+      }
+    },
+    {
+      "step": 7,
+      "tool": "disaster_type_recognition",
+      "args": {
+        "pre_image_path": "data/beriut_explosion_pre_7.png",
+        "post_image_path": "data/beriut_explosion_post_7.png",
+        "stpg": "$step_6"
+      }
+    }
+  ],
+  "execution_log": [
+    {
+      "step": 1,
+      "tool": "create_stpg",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 2,
+      "tool": "spatial_perception",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 3,
+      "tool": "spatial_perception",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 4,
+      "tool": "building_assess",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 5,
+      "tool": "road_damage_analysis",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 6,
+      "tool": "temporal_change_perception",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 7,
+      "tool": "disaster_type_recognition",
+      "status": "success",
+      "result_type": "STPG"
+    }
+  ]
+}

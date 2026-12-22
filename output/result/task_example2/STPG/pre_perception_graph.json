@@ -1,0 +1,187 @@
+{
+  "image_path": "data/nepal-flooding_00000002_pre_disaster_part2.png",
+  "regions": {
+    "region_1": {
+      "id": "region_1",
+      "semantic": "water body",
+      "bbox": [271.6845397949219, 0.1942596435546875, 223.12152099609375, 509.62884521484375],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "P`Z43m?1O1O1O2N1O1O1O1O1O1O1O1O1O1O1O001O1O1O1O2N1O1O1O2N1O1O1O2N1O2N1O2O1N1O2M3N2N3M2N1O2N2N1O2N1O2N2N1O1O3M1O3M2N2N11000O1O00101O0O101O011N111O1M4K5K6K3L4YDdLa:l3gD`LU;X4O2L4M100O001O000010OO101O0011N100N101O001O00001N20O01N2O1O0100O1O1O101O0O2N2N2N5K4K8I3M3M3L5L4L3L5L4L5K3L6K3L4M7I9G4L6I5L3L3N3L4M2N<D4L1O1O0QLSGk0m8gN`GY1`8YNmGi1S8hMZHZ2g7[MaHi2_7iLkHZ3V7\\LPIf3Q7PLVIS4Z93M5K5K4L4L6J3M6J5K4L3M6I3N5L3L3M6J5K4L5K4L5J5L3M2N3M3M2N5K5K5K5L2M4L3M6J>B5K2N5K3M6J4L6J6J4L2eJaEQ5l:K8H6J6J6I7H9B=F9D9C>D=Db0]Of0VOib8"
+      },
+      "confidence": 0.9626,
+      "properties": {}
+    },
+    "region_2": {
+      "id": "region_2",
+      "semantic": "farmland",
+      "bbox": [-1.1483840942382812, 97.49539184570312, 253.7049560546875, 412.8011474609375],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "T7=63c<EmDM[NY1c<QOjDW1T;lNiDW1U;kNeDZ1Z;iNdCN6_1T<c1O2N1O001O001O1O01O00001O0O1O10001O0000000000XJ_LQOa3m0dLQO[3\\N]LaN=Q3V3XNgLaN<P3m2RNaLhL=S29Q3h2ZL`LbNNX1R1i0KR3d2WL_LdN94KMMe0X1h0nNkNh0l4b2VL_LeN940;W1m03h3Q2QL]LlNO050K01O8;[1n02j3o1PLiLoNDN6;^1m01j3o1oKjLoNA811g1m0Ok3o1oKoLVO\\O1j1m0Mm3o1mKoLTO@3g1m0Ln3R2iKmLWOf1Q1[Oo3T2fK^O8`NQ4U2eK\\O6bNU4S2cK\\O5dNX4Q2aK\\O5eNZ4P2bKYO3gN[4R2aKWO2iN]4R2TKnKNX3a0jN]4[2QKkN9SOf4a5XKaJk4\\5SKgJn4W5oJnJR5n73nLiJVKY5e7301O11O0O01O1O1O00001O00000000001L3L5M200O101WFWJY9j5cF[J[9U6O2O1O001N2O00001]O^IfGb6Y8bIcG_6[8fI^G_6`8b0L3O2N2N1N3N2L3K_OYHTIe7n6WHVIf7l6YHVIe7c70mN[HPI0d0b7Z6cHmHK10i0`7Y6iHnHGi0^7Z6mHkHFl0\\7Y6RIfIm6Z6lHkH0j0S7\\6iHjH7j0P7V6fHSI2N8i0P7T6jHRI006j0P7S6RISIOi0o6Q6UIVILi0o6R6SIVI1e0l6U6eHUI<22OBb0Z7Z6SIUI1d0l6V6SIVI2d0k6S6QIWII1;e0j6S6RI\\IEL`0d0i6o5XIbI0?g6Q6jHZI:55a0g6Q6hH]I1010OL412e0Q7V6RI[IJL1d0R7U6TI\\IGL0f0T7R6XIbID<S7S6ZI^Jf6c5XI^Jh6c5VI^Ji6e5SI]Jm6f5mH]JS7P5lHeKS7Z4oHeKR7Y4PIbIL<3T1P7o4RIlI0U1n6P5mHPJ5o0o6c5QIQIKO38N9S7`6PIPILO38M9U7`6PITINi0S7\\5jHWJ:^OJo0Q7k4kHcJ249]OJ<M5R7Y5nH^Ka0jN]O42;e6E]Ie5N]Kb0hN^O50;e6h5]IlIMj0h0ROXOf0d6d5_IfI2m0g0Ie5f5kIaJMYO0a0Y5^OTKP6YOPJ<h0OZON`0Z5_ORKo5\\OPJ3K1m0:SOB2OO5f0\\5ZO_J5d0o5]OcJOMn03_4XOeJ9a0l5^O_J40i0GSOOZ5IgJ5`0n5@UJNF1O0100O01;>D3f0h4@gJ2`0n5AUJ2EM80H17>I2f0e4DiJNa0m5BUJ5MON:M_O1;b0l40ZK_5CQJML80H08482H`0m4O[K]5EPJ9MM642D4MEO9S5`0]KY5FoIh04B2C5N1OBP5j0`KZ5EmIj05B0_O:20e4AYK20h0`0X5GnIi03A=A@3OK1190F`4V1mKo4IkIj02AN_O107d0O[OJa4U1mKP5i1PJbNNWOMa4V1lKo4i1QJdNOf3R1mKn4h1QJgNNc3U1mKl43jIV16YOMa3W1mKl42kIX13YOO_3Y1mKk40mIY12bNJc00e3^1iKl4JjIO4>Jb05VOKP5b8WK^GC1j04g4S8bJkG;KC4i02g4T8fJfGJ04043JNb04j4V8PKhGJ0IOf01f4X8PKhGK0JOe01Y32UMW8TOkGL5a0IX35RMT8QObGO10735b0J4LT2?lMl7XOQH2Mc0KU3>lL\\8\\OZGe0LQ3b0jLZ8_OXGg0L_OO:Kn1k0QNW8AXGg0M]OO<Jm1n0PNT8CXGg0L]O1LJ9OS2o0QNc8:cF\\O4MH9OS2o0oM_8BfFi00]O6=Fm1o0lM_8EfFi0K@=FF<MU2P1kM^8FfFU1?WO]OP2R1iM^8MdFLMQ1e0XO[OH0\\2R1dMa87bFg0a0WO\\OKN\\2g:mMXEG5l0c0WO]O\\2U:bMgEO64IM0O5l0:VO0MA^2Y:eMhEN7O10Mm08WO2Z2h9jMZFIDm06XO3X2i9jMZFIDn04\\O1S2l9kMjEGh0n0ABLn1Q:nMbF1WO3:OLn1Q:oMbFc0BAHo1U:kMbFe0AAHn1V:lMbFb0AEFn1W:jMcFb0AFEm1X:kMcFa0@GEm1X:iMfFc0WOVOKS3Y:SMfFn0POo1Z:RMgFn0POP2Y:RMYF3_O?NC1g2[:SMWFP1@TOMe00T1]:UNSFo0DPOMi00Q1]:YNPFn0GjNNn00P1Z:\\NPFl0NIGm0\\:_NoEk0NJFk0^:`NmEl0NKFh0`:^NoEP1JGFn0b:ZNjEIF[15CLm0`:\\NhEKEZ17BMj0a:`NbE^1LXO1j0b:`N^Eb1MbN043EMY1e:lN^Ek11\\NNC0X1c:oN]Ek11\\NNC2U1b:QO^Ek1O]NNA5T1b:iNXE74h1LTN4>MB5S1c:jNXE63f11TN0b0K]O106U1d:lNUE65f18hNO;b:QORE56g1OSN1d0M\\O5m0h:UOPE1:Q2JaNN^ONO4g0m:ZOPEO8S2KlNOGn:AXEc1HZN2?MF4:o:FTE`1JUOO]O43S;KQE_1HF4mNU;OoDP3MnLV;2mD^1ID6iNU;6lDY1H[N3Z17jNS;:iDZ1M^O?iNk:c0cDY13WOR<_OoCX1NVOV<BnCR2J^M\\<`0lCl1\\<TNdCh1`<WNaCg1a<YN_Cd1d<\\NYC@JR2o<^NVCd1m<\\NRCc1P=\\NmB@Oh12_NU=7kBBN22Q14TOMMW=9kBCOo06VOKKY==mB?n=CnA>T>@kA`0X>^OgAa0]>^ObA3OKb>2]A3S?Ll@2c?M203K`[R4"
+      },
+      "confidence": 0.5065,
+      "properties": {}
+    },
+    "region_3": {
+      "id": "region_3",
+      "semantic": "building",
+      "bbox": [185, 33, 31, 30],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "]al23k?4M2N2M3N2M3N1O2N2O1O100O100O010O01O1O0O2N2N2N1O2M2N3N1N3N3Mcnc4"
+      },
+      "confidence": 0.7571,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_4": {
+      "id": "region_4",
+      "semantic": "building",
+      "bbox": [28, 59, 19, 23],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "YR>3k?3M3M3N2M2N3N1N201O0001N1M4M3M3N2N2MQ^X7"
+      },
+      "confidence": 0.7546,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_5": {
+      "id": "region_5",
+      "semantic": "building",
+      "bbox": [90, 14, 17, 22],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "dP]13k?4L4M4L3N2N001O10N1O0O2O1O1N3N3La_Z6"
+      },
+      "confidence": 0.6966,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_6": {
+      "id": "region_6",
+      "semantic": "building",
+      "bbox": [86, 98, 17, 24],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "eS[13i?6L2N2N2N2N2N100001O0O2O1O3N2M3Mi\\\\6"
+      },
+      "confidence": 0.6959,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_7": {
+      "id": "region_7",
+      "semantic": "building",
+      "bbox": [73, 82, 19, 21],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "lbT13j?4L3N3N1O2O011N2O0O00O2N101N1O101M4MXma6"
+      },
+      "confidence": 0.6611,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_8": {
+      "id": "region_8",
+      "semantic": "building",
+      "bbox": [49, 87, 34, 28],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "Tch05h?4N1N3M2N2O2N1O2O00010O0001O00010O00100O100O1O10O000010O1O0O3M3K6Ik\\f6"
+      },
+      "confidence": 0.5813,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_9": {
+      "id": "region_9",
+      "semantic": "building",
+      "bbox": [181, 59, 19, 19],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "Rbj23l?2L4N2N2N101O1000O100O3N0O1O1O1O2N2Mgmk4"
+      },
+      "confidence": 0.5146,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    }
+  },
+  "spatial_edges": [
+    ["region_1", "to the left of", "region_2"],
+    ["region_2", "above", "region_3"],
+    ["region_1", "to the upper-left of", "region_3"],
+    ["region_3", "to the left of", "region_4"],
+    ["region_2", "above", "region_4"],
+    ["region_1", "to the upper-left of", "region_4"],
+    ["region_4", "to the upper-right of", "region_5"],
+    ["region_3", "to the left of", "region_5"],
+    ["region_2", "above", "region_5"],
+    ["region_4", "to the lower-right of", "region_6"],
+    ["region_5", "below", "region_6"],
+    ["region_3", "to the lower-left of", "region_6"],
+    ["region_6", "to the upper-left of", "region_7"],
+    ["region_4", "to the lower-right of", "region_7"],
+    ["region_5", "below", "region_7"],
+    ["region_7", "to the lower-left of", "region_8"],
+    ["region_6", "to the left of", "region_8"],
+    ["region_4", "to the lower-right of", "region_8"],
+    ["region_3", "to the lower-left of", "region_9"],
+    ["region_5", "to the lower-right of", "region_9"],
+    ["region_6", "to the upper-right of", "region_9"]
+  ],
+  "metadata": {
+    "total_regions": 9,
+    "total_edges": 21,
+    "created_at": "2026-12-20T17:01:21.661569"
+  }
+}

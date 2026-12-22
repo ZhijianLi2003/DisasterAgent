@@ -1,0 +1,21 @@
+{
+  "checkpoint": "weight/road_weight.pth",
+  "cache_root": "../../../../../../cache/changemamba_road_tool",
+  "min_region_area": 100,
+  "use_watershed": false,
+  "save_visualization": true,
+  "classes": [
+    {
+      "damage_level": 1,
+      "damage_type": "intact"
+    },
+    {
+      "damage_level": 2,
+      "damage_type": "flood-submerged"
+    },
+    {
+      "damage_level": 3,
+      "damage_type": "debris-covered"
+    }
+  ]
+}

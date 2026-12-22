@@ -1,0 +1,5 @@
+[1] The type of disaster that occurred in this area is: explosion. (confidence: 1.00)
+[2] Several buildings were destroyed by the explosion. (confidence: 0.95)
+[3] The majority of buildings in the affected area remained intact after the explosion. (confidence: 0.95)
+[4] All observed roads in the vicinity remained intact following the explosion. (confidence: 0.95)
+[5] Water bodies in the area showed no visible changes due to the explosion. (confidence: 0.95)

@@ -1,0 +1,17 @@
+# ==========================================
+# Skill: Building damage counting (VQA)
+# ==========================================
+name: VQA_disaster_building_counting
+description: "Count buildings by damage level (Intact / Damaged / Destroyed) from pre/post disaster images and provide a concise quantitative answer."
+
+# The vqa_short pipeline skips evidence retrieval and full report generation.
+pipeline: vqa_short
+
+# ==================== Perception ====================
+perception:
+  # An empty list skips spatial_perception because building counts do not require open-vocabulary segmentation.
+  concepts: []
+
+  # Build evolution edges after assessing building damage.
+  evolution_min_iou: 0.3
+  evolution_top_k: 1

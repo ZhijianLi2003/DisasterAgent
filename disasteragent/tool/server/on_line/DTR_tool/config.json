@@ -1,0 +1,47 @@
+{
+  "dino_model_path": "weight/dinov3_L16",
+  "checkpoint": "weight/DTR_tool_weight.pth",
+  "cache_root": "../../../../../cache/dtr_tool",
+  "classes": [
+    {
+      "class_index": 0,
+      "disaster_type": "conflict"
+    },
+    {
+      "class_index": 1,
+      "disaster_type": "earthquake"
+    },
+    {
+      "class_index": 2,
+      "disaster_type": "explosion"
+    },
+    {
+      "class_index": 3,
+      "disaster_type": "fire"
+    },
+    {
+      "class_index": 4,
+      "disaster_type": "flood"
+    },
+    {
+      "class_index": 5,
+      "disaster_type": "hurricane"
+    },
+    {
+      "class_index": 6,
+      "disaster_type": "landslide"
+    },
+    {
+      "class_index": 7,
+      "disaster_type": "tornado"
+    },
+    {
+      "class_index": 8,
+      "disaster_type": "tsunami"
+    },
+    {
+      "class_index": 9,
+      "disaster_type": "volcano"
+    }
+  ]
+}

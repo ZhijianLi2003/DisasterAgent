@@ -1,0 +1,201 @@
+{
+  "verified": true,
+  "claims": [
+    {
+      "id": "claim_1",
+      "text": "Several buildings were destroyed by the explosion.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_2",
+      "text": "The majority of buildings in the affected area remained intact after the explosion.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_3",
+      "text": "All observed roads in the vicinity remained intact following the explosion.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_4",
+      "text": "Water bodies in the area showed no visible changes due to the explosion.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_disaster_type",
+      "text": "The type of disaster that occurred in this area is: explosion.",
+      "confidence": 1.0
+    }
+  ],
+  "evidence_refs": [
+    {
+      "id": "ev_1",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_4"
+    },
+    {
+      "id": "ev_2",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_12"
+    },
+    {
+      "id": "ev_3",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_14"
+    },
+    {
+      "id": "ev_4",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_27"
+    },
+    {
+      "id": "ev_5",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_3"
+    },
+    {
+      "id": "ev_6",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_5"
+    },
+    {
+      "id": "ev_7",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_6"
+    },
+    {
+      "id": "ev_8",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_7"
+    },
+    {
+      "id": "ev_9",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_8"
+    },
+    {
+      "id": "ev_10",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_30"
+    },
+    {
+      "id": "ev_11",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_31"
+    },
+    {
+      "id": "ev_12",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_32"
+    },
+    {
+      "id": "ev_13",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_33"
+    },
+    {
+      "id": "ev_14",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_34"
+    },
+    {
+      "id": "ev_15",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_1"
+    },
+    {
+      "id": "ev_16",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_2"
+    }
+  ],
+  "links": [
+    [
+      "claim_1",
+      "supported_by",
+      "ev_1"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_2"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_3"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_4"
+    ],
+    [
+      "claim_2",
+      "supported_by",
+      "ev_5"
+    ],
+    [
+      "claim_2",
+      "supported_by",
+      "ev_6"
+    ],
+    [
+      "claim_2",
+      "supported_by",
+      "ev_7"
+    ],
+    [
+      "claim_2",
+      "supported_by",
+      "ev_8"
+    ],
+    [
+      "claim_2",
+      "supported_by",
+      "ev_9"
+    ],
+    [
+      "claim_3",
+      "supported_by",
+      "ev_10"
+    ],
+    [
+      "claim_3",
+      "supported_by",
+      "ev_11"
+    ],
+    [
+      "claim_3",
+      "supported_by",
+      "ev_12"
+    ],
+    [
+      "claim_3",
+      "supported_by",
+      "ev_13"
+    ],
+    [
+      "claim_3",
+      "supported_by",
+      "ev_14"
+    ],
+    [
+      "claim_4",
+      "supported_by",
+      "ev_15"
+    ],
+    [
+      "claim_4",
+      "supported_by",
+      "ev_16"
+    ]
+  ],
+  "metadata": {
+    "total_claims": 5,
+    "total_evidence_refs": 16,
+    "total_links": 16,
+    "verified_claims": 5,
+    "unverified_claims": 0
+  }
+}

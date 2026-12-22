@@ -1,0 +1,304 @@
+{
+  "evolution_edges": [
+    {
+      "id": "evo_1",
+      "pre_id": "region_1",
+      "post_id": "region_1",
+      "evolution_type": "maintained",
+      "iou": 0.936
+    },
+    {
+      "id": "evo_2",
+      "pre_id": "region_2",
+      "post_id": "region_2",
+      "evolution_type": "maintained",
+      "iou": 0.9762
+    },
+    {
+      "id": "evo_3",
+      "pre_id": "region_3",
+      "post_id": "region_3",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_4",
+      "pre_id": "region_4",
+      "post_id": "region_4",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Destroyed"
+    },
+    {
+      "id": "evo_5",
+      "pre_id": "region_5",
+      "post_id": "region_5",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_6",
+      "pre_id": "region_6",
+      "post_id": "region_6",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_7",
+      "pre_id": "region_7",
+      "post_id": "region_7",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_8",
+      "pre_id": "region_8",
+      "post_id": "region_8",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_9",
+      "pre_id": "region_9",
+      "post_id": "region_9",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_10",
+      "pre_id": "region_10",
+      "post_id": "region_10",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_11",
+      "pre_id": "region_11",
+      "post_id": "region_11",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_12",
+      "pre_id": "region_12",
+      "post_id": "region_12",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Destroyed"
+    },
+    {
+      "id": "evo_13",
+      "pre_id": "region_13",
+      "post_id": "region_13",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_14",
+      "pre_id": "region_14",
+      "post_id": "region_14",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Destroyed"
+    },
+    {
+      "id": "evo_15",
+      "pre_id": "region_15",
+      "post_id": "region_15",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_16",
+      "pre_id": "region_16",
+      "post_id": "region_16",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_17",
+      "pre_id": "region_17",
+      "post_id": "region_17",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_18",
+      "pre_id": "region_18",
+      "post_id": "region_18",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_19",
+      "pre_id": "region_19",
+      "post_id": "region_19",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_20",
+      "pre_id": "region_20",
+      "post_id": "region_20",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "unknown"
+    },
+    {
+      "id": "evo_21",
+      "pre_id": "region_21",
+      "post_id": "region_21",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_22",
+      "pre_id": "region_22",
+      "post_id": "region_22",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_23",
+      "pre_id": "region_23",
+      "post_id": "region_23",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_24",
+      "pre_id": "region_24",
+      "post_id": "region_24",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_25",
+      "pre_id": "region_25",
+      "post_id": "region_25",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "unknown"
+    },
+    {
+      "id": "evo_26",
+      "pre_id": "region_26",
+      "post_id": "region_26",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_27",
+      "pre_id": "region_27",
+      "post_id": "region_27",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Destroyed"
+    },
+    {
+      "id": "evo_28",
+      "pre_id": "region_28",
+      "post_id": "region_28",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_29",
+      "pre_id": "region_29",
+      "post_id": "region_29",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_30",
+      "pre_id": "region_30",
+      "post_id": "region_30",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_31",
+      "pre_id": "region_31",
+      "post_id": "region_31",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_32",
+      "pre_id": "region_32",
+      "post_id": "region_32",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_33",
+      "pre_id": "region_33",
+      "post_id": "region_33",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_34",
+      "pre_id": "region_34",
+      "post_id": "region_34",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_35",
+      "pre_id": "region_35",
+      "post_id": "region_35",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_36",
+      "pre_id": "region_36",
+      "post_id": "region_36",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    },
+    {
+      "id": "evo_37",
+      "pre_id": "region_37",
+      "post_id": "region_37",
+      "evolution_type": "maintained",
+      "iou": 1.0,
+      "assessment": "Intact"
+    }
+  ],
+  "metadata": {
+    "total_edges": 37,
+    "count_by_type": {
+      "maintained": 37
+    }
+  }
+}

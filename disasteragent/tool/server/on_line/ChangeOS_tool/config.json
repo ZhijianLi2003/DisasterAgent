@@ -1,0 +1,27 @@
+{
+  "checkpoint": "weight/changeos_r101.pt",
+  "cache_root": "../../../../../cache/changeos_tool",
+  "input_size": 512,
+  "min_building_area": 100,
+  "erode_size": 3,
+  "use_watershed": false,
+  "save_visualization": true,
+  "classes": [
+    {
+      "damage_level": 1,
+      "damage_type": "no-damage"
+    },
+    {
+      "damage_level": 2,
+      "damage_type": "minor-damage"
+    },
+    {
+      "damage_level": 3,
+      "damage_type": "major-damage"
+    },
+    {
+      "damage_level": 4,
+      "damage_type": "destroyed"
+    }
+  ]
+}

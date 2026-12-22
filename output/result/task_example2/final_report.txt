@@ -1,0 +1,7 @@
+A severe flood has caused the river to expand significantly, inundating adjacent farmland and transforming it into a vast body of water [1][3][4]. While seven buildings sustained minor damage, no structures were completely destroyed or heavily damaged [2]. The rising waters have submerged large sections of the landscape, leaving only elevated vegetation and rooftops visible above the murky surface.
+
+Reference:
+[1] The type of disaster that occurred in this area is: flood.
+[2] Building damage: 0 no-damage, 7 minor-damage, 0 major-damage, 0 destroyed.
+[3] A water body expanded significantly, increasing its area by a factor of approximately 3.3.
+[4] An area previously identified as farmland was inundated and transformed into a water body.
