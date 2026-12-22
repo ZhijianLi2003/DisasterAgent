@@ -1,0 +1,41 @@
+[Disaster Type] explosion
+
+[Evolution Edges] Total: 37
+  [MAINTAINED] 37 edges:
+    evo_1: region_1(pre,water body) -> region_1(post,water body), assessment=N/A
+    evo_2: region_2(pre,water body) -> region_2(post,water body), assessment=N/A
+    evo_3: region_3(pre,building) -> region_3(post,building), assessment=Intact
+    evo_4: region_4(pre,building) -> region_4(post,building), assessment=Destroyed
+    evo_5: region_5(pre,building) -> region_5(post,building), assessment=Intact
+    evo_6: region_6(pre,building) -> region_6(post,building), assessment=Intact
+    evo_7: region_7(pre,building) -> region_7(post,building), assessment=Intact
+    evo_8: region_8(pre,building) -> region_8(post,building), assessment=Intact
+    evo_9: region_9(pre,building) -> region_9(post,building), assessment=Intact
+    evo_10: region_10(pre,building) -> region_10(post,building), assessment=Intact
+    evo_11: region_11(pre,building) -> region_11(post,building), assessment=Intact
+    evo_12: region_12(pre,building) -> region_12(post,building), assessment=Destroyed
+    evo_13: region_13(pre,building) -> region_13(post,building), assessment=Intact
+    evo_14: region_14(pre,building) -> region_14(post,building), assessment=Destroyed
+    evo_15: region_15(pre,building) -> region_15(post,building), assessment=Intact
+    evo_16: region_16(pre,building) -> region_16(post,building), assessment=Intact
+    evo_17: region_17(pre,building) -> region_17(post,building), assessment=Intact
+    evo_18: region_18(pre,building) -> region_18(post,building), assessment=Intact
+    evo_19: region_19(pre,building) -> region_19(post,building), assessment=Intact
+    evo_20: region_20(pre,building) -> region_20(post,building), assessment=unknown
+    evo_21: region_21(pre,building) -> region_21(post,building), assessment=Intact
+    evo_22: region_22(pre,building) -> region_22(post,building), assessment=Intact
+    evo_23: region_23(pre,building) -> region_23(post,building), assessment=Intact
+    evo_24: region_24(pre,building) -> region_24(post,building), assessment=Intact
+    evo_25: region_25(pre,building) -> region_25(post,building), assessment=unknown
+    evo_26: region_26(pre,building) -> region_26(post,building), assessment=Intact
+    evo_27: region_27(pre,building) -> region_27(post,building), assessment=Destroyed
+    evo_28: region_28(pre,building) -> region_28(post,building), assessment=Intact
+    evo_29: region_29(pre,building) -> region_29(post,building), assessment=Intact
+    evo_30: region_30(pre,road) -> region_30(post,road), assessment=Intact
+    evo_31: region_31(pre,road) -> region_31(post,road), assessment=Intact
+    evo_32: region_32(pre,road) -> region_32(post,road), assessment=Intact
+    evo_33: region_33(pre,road) -> region_33(post,road), assessment=Intact
+    evo_34: region_34(pre,road) -> region_34(post,road), assessment=Intact
+    evo_35: region_35(pre,road) -> region_35(post,road), assessment=Intact
+    evo_36: region_36(pre,road) -> region_36(post,road), assessment=Intact
+    evo_37: region_37(pre,road) -> region_37(post,road), assessment=Intact

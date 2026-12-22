@@ -1,0 +1,17 @@
+# Linux / Python 3.12; CUDA 12.8 for RTX 5090.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# Model inference and building postprocessing
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+numpy==2.2.6
+Pillow==12.3.0
+scikit-image==0.25.2
+opencv-python-headless==4.11.0.86
+pycocotools==2.0.10
+
+# FastAPI service
+fastapi==0.115.12
+uvicorn==0.34.3
+pydantic==2.11.7
+starlette==0.46.2

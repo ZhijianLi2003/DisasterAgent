@@ -1,0 +1,204 @@
+{
+  "image_path": "data/nepal-flooding_00000002_post_disaster_part2.png",
+  "regions": {
+    "region_1": {
+      "id": "region_1",
+      "semantic": "forest or vegetation",
+      "bbox": [-2.16607666015625, 0.414154052734375, 336.4485778808594, 510.56549072265625],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "8o0i1UOgN83JFKi0h0`0L:HVNFe18_NF2=JC`094f0:SOF8[OG5:=IEOi0e0b003KO1aNKKB1723>g0;TOH9]O0`0CG2I0f00YO<0Ac1g0XOYOUO33l0MROm0N_O0F;N14IL00h0`05;XOYOI4<JMc0F_O5LKk00VO60K1O\\1k0ZOZOAh0R1QOfN;1012N`0>5<B[OLNIc07=GlNL2O\\10bNj0d0[OJ4C3g0CAOL:1OM44>49?9n1UOhNh0kNPOLe0a0ZOXOL0:2LN_13[Of0:o1QOiNm0gNmNNf0b01ZOV11oNe0:R2kNiNo0iNnNKg0b00\\OX1LPOf0:U2dNkNQ1iNoNLh0<3\\OX1NoNc0;Y2^NmN0UNR1b0oN0i065YOQO0U1OM27`0;X4\\NVKQ1X1I_OLYOC0G1U1OM28?:[4\\O^LH]OKZO_O15N;10O`01>;5_4UOeLMWO4YO70SO0T118:5`4POhL1TOT1ZOVNO22V10885a4mNkL3QO5ZO91lNOX12967b4iNkL5RO2YOXO1Q12POLW12<45f4fNkL6QO4YOXOO10h0;?F<36j4`NkL8oN8XOZO0e0;BE?2k0N7o4[NnL8kN_1CZOF^2n4^LPM9jNb1B\\NE?1l2o4ZLRM1nM7h0;XOL0:;BE`00l2V7bLbIi1CWOE_2]5XLYL6SOm1BVOE`2U5aL`Mi1fMVOEQ12QOQ5QOaMg0_MH7g2OgMh4VOaM`0fMK1g23iMb4WOdMOXN7^Oh28SNS4POQNBaNb0TO0GZO3:Mf1c0Bm3SO@1XLL4CGi1b0Fh3ROC0YLI`0^1NFf3TOCNYLZOG9m03UOQ1h07a3UOEMcMBeNR1d0:^3UOENdM^OjNR1a0=Z3VOGMdM\\OnNQ1??X3WOFN]N9gNb0U3WOGO\\N8iNa0T3WOIOfNM^Nm0R3VOLNiNZOYM;R1U1Q3UONMlK^OP3;UNU1R3SOONnNIRNV1Q3PO3GRO3oMS1fNkNj34c0FQO9lM^1Q;bNnD`1P;aNPE_1P;aNSE\\1l:eNTE[1k:fNVEY1j:gNWDEBMd0g1c;fNUDICJf0f1b;hNSDJ=^1a;gNQDK?_1`;eNnCOb0]1_;iNhCLh0\\1`;WOaDj0_;UOaDk0_;UO`Dm0`;UNgCi0i0S1f;iN[DW1f;hNZDX1f;hNZDX1g;gNYDY1j;dNUD]1l;bNTD]1m;cNSD]1l;eNRD[1n;fNRDY1b:\\NiE<DX1b:`NgE:FT1d:eNcE8IP1e:lN_E5Kj0k:SOWE5Ng0k:ZOQEO5e0i:IdDEe0`0g:l0ZETOc:o0]EQO^3dNi2]2kInN[3fNh2]2nImNU3mNj2W2RJlNR3nNl2V2TJiNm2UOo2R2UJhNi2YOR3P2VJeNg2\\OS3o1VJdNg2^OS3n1WJcNe2@T3n1XJ`Nb2DV3l1XJ`Na2CY3n1UJ_Nb2nN^La0l6R2TJ_Ng2ROYL3m6]2SJ]Nh2QOYLON3n6`2SJ]Na2POcLO32f6c2RJ\\Ne2\\OZ3e0UI`0k0]Og2^Oi2EhINKQ14d0f0ZOh9XO\\Eo07a0c0XOi9C]E89o0?UOh9H`E1<S1;SOh9JbEO<U19ROEUOd9g0QFIa0Y15UNZOj0;[O_9g0VFBe0]13nN[OFc9n0QG>NRO\\ODa9o0UG;LJk8_ObFWOf0c1JIm8^OcFUOf0e1GKn8]OeFROf0h1EJo8\\OgFQOd0l1DHo8]OiFnNd0o1AGR9]OiFmNa0U2@@W9_OhFkN=X4m8mLgFkN9Z4P9lLgFjN8Z4R9lLfFkN6Y4T9mLfFkN4X4V9nLfFoNNS4\\9oLfF`3Y9`LhF_3X9aLiF^3V9dLjFb0Oa0V9oNkF>3?R9UOkF;6=o8YOkF98;n8]OjF899m8AiF5;9m8CgF4=5o8HcF2?NU91\\F1`0LU93[F0a0_O@lNg9e1XFOc0^OBiNf9i1UF0c0]Oc9c0jEOd0]Oc9d0iEOd0[Oe9f0gENf0WOg9k0cEMg0VOg9m0cELg0VOg9n0bEJj0TOg9R1_EHm0TOe9S1_EGo0SOe9T1]EGQ1ROd9V1\\EFR1QOe9Y1YEES1POf9Z1XEDT1QOe9[1WEBV1ROd9\\1VE^OZ1WO_9[1WE^OY1YO_9Y1XE]OZ1[O]9X1YE]OY1\\O[9Z1\\EZOY1]OX9\\1^EYNLf0]1FW9^1hEkNP1HV9_1jEiNo0IV9_1kEiNm0JV9_1mEfNj0NX9^1mEeNd03^9Y1nEdNb05_9Y1mEdNa05`9Y1oEbN`06`9Z1PF`N>7a9Z1QF_N=9a9X1QFaN<8b9X1RF`N<9`9Y1RFaN;8a9X1SFbN;7a9V1RFjN73e9T1RFnN41j8fNeG]2[Og0l8RMeGe5W8bJdGa5W8fJdG]5Z8V1L4M3M3N1O1O2NjNPH^Jo7a5TH^Jk7a5WH_Jh7b5YH]Jf7c5[H\\Je7d5]H[Jb7^3THgM<jN^7a3VHbM?mNZ7b3WH\\Md0ROT7c3XHZMf0ROQ7f3YHVMh0SOn6h3\\HbLNWOh0`0m6g3`H]LO[Ob0d0m6e3eHWLO_O=g0n6d3hHRL0B8k0m6c3lHnK1C5n0l6b3oHjK2F2o0j6d3SIdK4HOQ1g6e3VIaK6ILQ1g6f3WI_K8IIS1f6g3YI\\K<HCW1e6h3[IXK?H@Y1n0dNY4U5jJVK?I_OX1n0fNX4T5nJSK`0JYOZ1P1fNm3_5ZKgJa0JVO\\1Q1dNg3f5aKaJ`0JUO[1T1eNc3g5eK^J?a19ZNa3i5gK\\J`0_19\\N_3j5iKZJ?`18]N`3i5iK[J>_18^N`3i5jKZJ>^19_N]3k5lKXJ>^19`NZ3l5QLSJ=a19_NX3Y5`KRKc0A>f17VNhN5`4\\5cKPKg1Y1AZNT3\\5gKPKc1[1BXNU3[5iKQK_1^1BTNX3\\5hKRK]1_1W4^3_JRKY1a1W4]3aJRKW1b1X4[3bJSKV1b1X4Z3cJTKT1c1X4Y3eJTKS1c1X4X3fJUKQ1d1X4W3hJUKP1d1W4W3jJUKm0f1X4U3lJUKh0j1[4Q3nJUKe0l1\\4o2PKUK`0P2^4k2TKUK=P2X4R3\\KnJIDK]2m4R3aKmJB6Bk1Z5b1hJ\\Mj0RO_Oi2d4U1RKnLm0TO[Ok2b4d2SLbJTOBOZ3h3gLRMl53bJTOAOZ3e3QMkLc5?aJSO_ON]3S3iMSMl4i0`JVOl2b2]4XNhHWOj2]2a4\\NfHWOj2Y2b4`NeHXOi2V2U2cMgLo0\\NYOh2S2l1fMfJO3OW2P1]N[Of2o1n1hMkJNR2Q1`N[Oe2l1P2hMjJ0o1S1bNZOe2i1Q2jMoLT1\\NZOf2FcLf1i7\\OoHYOS3S1h3JVISOT3P1c30ZIQOU3k0_36]IoNU3g0_3;]IoNT3a0`3b0]ImNT3>Z1QOkK4]Ob1:lNT3:[1UOhK8ZO^1`0mNR35]1YOfK;VO\\1e0lNS3Fg1IXK>RO[1l0jNS3[Om13QKa2ORNT9ChF]23QNn8KjFV28oMn8MeFX2<lMm85WFW2l0dMm8`3RGaLm8_3SGaLl8a3SG`Lj8b3UG_Lk8b3SG`Lo4UOnM]4PMbLn4TOQN[4mLfLo4XOkMU4QMhLQ5ZOgMQ4RMkLU5UOgMn5X2SJfMn5[2RJdMo5\\2QJbMP6a2nI\\MT6d2lI[MV6d2kIYMW6h2jITMX6m2gIRMZ6k2jIPMZ6m2iImL]6S3dIjL^6V3bIhL`6X3aIfL`6Y3aIgL`6X3_IhLb6W3^IjLc6T3]IlLd6T3\\IlLe6R3\\ImLf6o2[IRMg6m2YIRMi6m2VIRMn6l2RISMR7SNlGO=V4d0hMh7V2WHiMm7U2RHhMS8V2nGcM[8[2eGcM^8\\2bGbMa8^2]G`Mg8`2XG[Mn8e2PGZMS9g2jFXMY9h2fFVM\\9l2aFSMa9P3\\FnLg9S3VFlLl9V3PFkLR:Z3gEfL[:WOkEc4Z:UKmEg4i:L3L5I6I8L3N2N2O1O2M2N2N2N1fMgCk0[<TOlCb0X<]OmCLf<3_C^Ok<b0Z100O2O0O2O0O3M2M4L5HP\\i2"
+      },
+      "confidence": 0.6983,
+      "properties": {}
+    },
+    "region_2": {
+      "id": "region_2",
+      "semantic": "water body",
+      "bbox": [211.3848419189453, 1.5664825439453125, 305.6083984375, 510.1978759765625],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "V_\\33m?1N100N2N2O2M2N2N1O2N2N11O000O11N2N11O010OfA^OV=c0jB@S=a0mBAo<?SCCh<?YCAc<b0^C_O\\<e0eC]OU<f0lCZOR<h0nCYOo;h0RDYOj;j0VDWOe;m0[DTOb;n0^DSO^;Q1aDQOg:^OeDc1d0oNd:H^D\\1n0mNa:j1^EVN^:n1bESNX:S2gEmMQ:[2oEfMi9b2VF^Md9i2[FWM`9n2`FRM\\9S3cFoLS9Z3lFgLQ9\\3nFgLn8[3lFjKZOm0f9]3lFkLR9X3iFlLU9X3dFlL[9m4O1O\\OaFjJ\\9k4cFcK[9_4eFaKY9a4hF^KW9c4iF^KU9c4kF]KS9e4nF[Ko8g4QGYKl8j4TGVKi8m4VGUKg8m4YGSKf8n4ZGSKc8o4\\GSKb8V6O2N2M3N3M2N2M4Ld0]OmMfHfKR7^4nHdKi6c4WI^Ke6f4ZI[Kd6f4\\I[Ka6g4`IYK[6k4dIWKX6l4hITKW6m4iITKS6o4mIQKQ6a7MaMRJPKl5R5TJoJi5f7N^MYJnJd5T5\\JmJ:aMf4e7PK\\Kl4f4TK[Ki4g4WKZKf4h4ZK\\K`4e4aK^KY4e4hK[KT4h4lKZKP4h4oKZKo3g4QLYKm3i4SLXKl3h4TLXKj3j4VLWKh3j4XLVKf3l4ZLUKb3n4^LRK`3P5`LPKc1^L1e8\\NmJ^1eL1a8aNjJ]1lLTOS9^OQJ]1RMdNY9OeI[1W7eNjHY1W7gNiHX1Q;M3N2N2N2O3L4H8Jm;DbD0O10000000000000000001O000000Q`20o_M1O0O100001OO010000000001O00000001O00000000000000000000000000000000O1000O1000O100001O0O1000000010O0001OO10001O000000000000000000000001OO100000O10O10O02O00000000000000QP20ooM0000001O0000000000000O2O000O02O001O0O100000PP10PPO000000001O00001O1O001N11O0001O1O001OM3N200O100000O02O0000000001O0O110N102i@5_2L@Oa5NVH4855Fg00TO8Q1IUO70IZ17eNG`22SM8NF"
+      },
+      "confidence": 0.8241,
+      "properties": {}
+    },
+    "region_3": {
+      "id": "region_3",
+      "semantic": "water body",
+      "bbox": [1.1793975830078125, 103.49101257324219, 245.58612060546875, 408.30859375],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "m79d?5^OGSAa0j>;[NROiB1V1o0d:VOSE94a0g:\\OoD86>i:_OkD7:;f:HcD9a01i:Y1REjNS3hNR4`2fHkNW3gNQ4`2eHlNY3dNR4d2]HlNb3^NS4^4lK`KW4_4XJcKWONhN0j7`4`IaKUO6e0Ng6\\4YIeKVO5i0Kh6\\4UIiKQO7Q1Ej6[4RIaL3TOk6\\4QIaL2TOn6\\4nHbL0SOT7[4mHaLMUOW7Y4mHZLVOUOd09Z7LnGT4m0aLWOVOb0;h7l3_HcLWOTOb0>i7j3_HfLHCj7g3^HeLAKR8_3^HdLZO3Z8W3]HeLXO7Z8T3^HeLSO=_8l2_HgLQO>a8j2^HiLPO>a8h2aHiLmNd05kN4NT7i3fI^Ok0jLU3h3PL_Oe0VMT3Y3XLB<]M[3Q3YLD6`Ma3l2XLE5bMc3lN\\Ka3m0^OnN^MV1i0m3Z2nK]OSO`MP1i0P4Z2mK[OUObMm0i0R4Z2lKZOUOcMl0k0S4Y2kKXOVOdMl0k0U4Y2^K^L@j21eMj0l0V4Z2TKeLIa21eMj0m0Y4P3jJ_N3eM?U1e4h2hJ_N2eM=Y1i4P5hJ^J;d0m4k4lJcJOf0W5e4lJlLT5T3lJlLU5o61O001O0O100001O\\JaJg0_5YOaJg0_5YOaJg0_5m401OO0101N100O1N101M2NTIRKl2l4RMYKm2g4QM\\Kn2d4oL_KQ3a4mLbKR3^4lLdKS3]4kLeKU3\\4hLfKW3[4hLfKW3[4hLfKX3\\4eLeKZ3\\4eLdK\\3^4bLbK]3`4aL`K`3a4_L_KT3ZOnIY5n2]KS3P5lLPKR3R5nLmJQ3V5oLiJP3X5RMeJn2]5TM^Jm2d5f31N3J6N2M2M4M2O1O1O1O0010O0O2N101N1O10N2O1O1000O1O1O2O1O0O2N2L4O1O1O1N2]ObFcJ_9[5dFbJ^9\\5d0O1N2N2O1M3O1O1O1O10N2N3N1N2O1O2M2O1N2O100O2N1O2O1N2O1N2SOSJdGo5X8WJeGi5W8]JeGf5V8bJdG`5Y8V1L3N3M3N1O2N2M2O1O1O1O1O1O1gIPHa4Q8^KQH_4Q8`KPH_4Q8aKPH]4Q8bKPH\\4R8dKnG[4S8dKnG[4S8dKnGZ4U8eKjG[4W8eKhGZ4[8dKfGZ4\\8fKcGY4_8gK`GX4c8gK\\GX4f8hKZGW4g8hKZGV4i8gKYGW4i8hKXGR4n8nKRGj3V9ULkFg3Z9WLgFg3[9YLeFf3\\9ZLdFe3\\9\\LdFc3]9^LcF`3]9aLcF^3^9bLbF\\3`9dL`F[3a9fL^FY3c9gL]FX3d9iL[FV3f9jLYFW3g9jLXFU3i9lLUFU3k9mLQFT3P:^11O0O1O1O2M2O1M3J6M3M3E;M2QOiDUMY;g2oDSMS;[2fE[M]:Z2k1J5M3O1O3M3M4L7I7H6K3L3L5L3M3N2M5Df@J_jT4"
+      },
+      "confidence": 0.7912,
+      "properties": {}
+    },
+    "region_4": {
+      "id": "region_4",
+      "semantic": "building",
+      "bbox": [185, 33, 31, 30],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "]al23k?4M2N2M3N2M3N1O2N2O1O100O100O010O01O1O0O2N2N2N1O2M2N3N1N3N3Mcnc4"
+      },
+      "confidence": 0.7571,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_5": {
+      "id": "region_5",
+      "semantic": "building",
+      "bbox": [28, 59, 19, 23],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "YR>3k?3M3M3N2M2N3N1N201O0001N1M4M3M3N2N2MQ^X7"
+      },
+      "confidence": 0.7546,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_6": {
+      "id": "region_6",
+      "semantic": "building",
+      "bbox": [90, 14, 17, 22],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "dP]13k?4L4M4L3N2N001O10N1O0O2O1O1N3N3La_Z6"
+      },
+      "confidence": 0.6966,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_7": {
+      "id": "region_7",
+      "semantic": "building",
+      "bbox": [86, 98, 17, 24],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "eS[13i?6L2N2N2N2N2N100001O0O2O1O3N2M3Mi\\\\6"
+      },
+      "confidence": 0.6959,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_8": {
+      "id": "region_8",
+      "semantic": "building",
+      "bbox": [73, 82, 19, 21],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "lbT13j?4L3N3N1O2O011N2O0O00O2N101N1O101M4MXma6"
+      },
+      "confidence": 0.6611,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_9": {
+      "id": "region_9",
+      "semantic": "building",
+      "bbox": [49, 87, 34, 28],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "Tch05h?4N1N3M2N2O2N1O2O00010O0001O00010O00100O100O1O10O000010O1O0O3M3K6Ik\\f6"
+      },
+      "confidence": 0.5813,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    },
+    "region_10": {
+      "id": "region_10",
+      "semantic": "building",
+      "bbox": [181, 59, 19, 19],
+      "mask": {
+        "size": [
+          512,
+          512
+        ],
+        "counts": "Rbj23l?2L4N2N2N101O1000O100O3N0O1O1O1O2N2Mgmk4"
+      },
+      "confidence": 0.5146,
+      "properties": {
+        "damage_level": 2,
+        "damage_label": "Minor-damage",
+        "source": "sam3+changeos"
+      }
+    }
+  },
+  "spatial_edges": [
+    ["region_1", "to the right of", "region_2"],
+    ["region_1", "to the lower-left of", "region_3"],
+    ["region_2", "to the left of", "region_3"],
+    ["region_1", "above", "region_4"],
+    ["region_2", "to the upper-left of", "region_4"],
+    ["region_3", "above", "region_4"],
+    ["region_4", "to the left of", "region_5"],
+    ["region_1", "to the upper-left of", "region_5"],
+    ["region_3", "above", "region_5"],
+    ["region_5", "to the upper-right of", "region_6"],
+    ["region_4", "to the left of", "region_6"],
+    ["region_1", "above", "region_6"],
+    ["region_5", "to the lower-right of", "region_7"],
+    ["region_6", "below", "region_7"],
+    ["region_4", "to the lower-left of", "region_7"],
+    ["region_7", "to the upper-left of", "region_8"],
+    ["region_5", "to the lower-right of", "region_8"],
+    ["region_6", "below", "region_8"],
+    ["region_8", "to the lower-left of", "region_9"],
+    ["region_7", "to the left of", "region_9"],
+    ["region_5", "to the lower-right of", "region_9"],
+    ["region_4", "to the lower-left of", "region_10"],
+    ["region_6", "to the lower-right of", "region_10"],
+    ["region_7", "to the upper-right of", "region_10"]
+  ],
+  "metadata": {
+    "total_regions": 10,
+    "total_edges": 24,
+    "created_at": "2026-12-20T17:01:21.662324"
+  }
+}

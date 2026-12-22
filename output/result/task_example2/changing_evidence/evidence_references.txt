@@ -1,0 +1,4 @@
+[1] The type of disaster that occurred in this area is: flood. (confidence: 1.00)
+[2] Building damage: 0 no-damage, 7 minor-damage, 0 major-damage, 0 destroyed. (confidence: 0.95)
+[3] A water body expanded significantly, increasing its area by a factor of approximately 3.3. (confidence: 0.95)
+[4] An area previously identified as farmland was inundated and transformed into a water body. (confidence: 0.95)

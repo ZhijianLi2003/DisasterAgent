@@ -1,0 +1,141 @@
+{
+  "verified": true,
+  "claims": [
+    {
+      "id": "claim_1",
+      "text": "Building damage: 0 no-damage, 7 minor-damage, 0 major-damage, 0 destroyed.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_2",
+      "text": "A water body expanded significantly, increasing its area by a factor of approximately 3.3.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_3",
+      "text": "An area previously identified as farmland was inundated and transformed into a water body.",
+      "confidence": 0.95
+    },
+    {
+      "id": "claim_4",
+      "text": "New forest or vegetation appeared in the post-disaster imagery where none was detected before.",
+      "confidence": 0.1
+    },
+    {
+      "id": "claim_disaster_type",
+      "text": "The type of disaster that occurred in this area is: flood.",
+      "confidence": 1.0
+    }
+  ],
+  "evidence_refs": [
+    {
+      "id": "ev_1",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_3"
+    },
+    {
+      "id": "ev_2",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_4"
+    },
+    {
+      "id": "ev_3",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_5"
+    },
+    {
+      "id": "ev_4",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_6"
+    },
+    {
+      "id": "ev_5",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_7"
+    },
+    {
+      "id": "ev_6",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_8"
+    },
+    {
+      "id": "ev_7",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_9"
+    },
+    {
+      "id": "ev_8",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_1"
+    },
+    {
+      "id": "ev_9",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_2"
+    },
+    {
+      "id": "ev_10",
+      "ref_type": "evolution_edge",
+      "ref_id": "evo_10"
+    }
+  ],
+  "links": [
+    [
+      "claim_1",
+      "supported_by",
+      "ev_1"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_2"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_3"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_4"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_5"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_6"
+    ],
+    [
+      "claim_1",
+      "supported_by",
+      "ev_7"
+    ],
+    [
+      "claim_2",
+      "supported_by",
+      "ev_8"
+    ],
+    [
+      "claim_3",
+      "supported_by",
+      "ev_9"
+    ],
+    [
+      "claim_4",
+      "supported_by",
+      "ev_10"
+    ]
+  ],
+  "metadata": {
+    "total_claims": 5,
+    "total_evidence_refs": 10,
+    "total_links": 10,
+    "verified_claims": 5,
+    "unverified_claims": 0
+  }
+}

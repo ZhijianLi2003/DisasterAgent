@@ -1,0 +1,18 @@
+{
+  "checkpoint": "weight/sam3/sam3.pt",
+  "bpe_path": "sam3/assets/bpe_simple_vocab_16e6.txt.gz",
+  "cache_root": "../../../../../cache/sam3_tool",
+  "concepts": [
+    "forest or vegetation",
+    "water body",
+    "farmland",
+    "bridge",
+    "open-space ground",
+    "stadiums",
+    "port facilities",
+    "storage tank",
+    "airport",
+    "building",
+    "road"
+  ]
+}

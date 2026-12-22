@@ -1,0 +1,17 @@
+[Disaster Type] flood
+
+[Evolution Edges] Total: 10
+  [MAINTAINED] 7 edges:
+    evo_3: region_3(pre,building) -> region_4(post,building), assessment=Minor-damage
+    evo_4: region_4(pre,building) -> region_5(post,building), assessment=Minor-damage
+    evo_5: region_5(pre,building) -> region_6(post,building), assessment=Minor-damage
+    evo_6: region_6(pre,building) -> region_7(post,building), assessment=Minor-damage
+    evo_7: region_7(pre,building) -> region_8(post,building), assessment=Minor-damage
+    evo_8: region_8(pre,building) -> region_9(post,building), assessment=Minor-damage
+    evo_9: region_9(pre,building) -> region_10(post,building), assessment=Minor-damage
+  [TRANSITIONED_TO] 1 edges:
+    evo_2: region_2(pre,farmland) -> region_3(post,water body)
+  [APPEARED] 1 edges:
+    evo_10: null -> region_1(post,forest or vegetation)
+  [EXPANDED] 1 edges:
+    evo_1: region_1(pre,water body) -> region_2(post,water body), area_ratio=3.3178

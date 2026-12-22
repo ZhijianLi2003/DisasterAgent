@@ -1,0 +1,17 @@
+# ==========================================
+# Skill: Disaster type recognition (VQA)
+# ==========================================
+name: VQA_disaster_type_recognition
+description: "Identify disaster type (earthquake, flood, hurricane, volcano, explosion, wildfire, tornado, tsunami, conflict, landslide) from pre/post disaster images and provide a concise answer."
+
+# The vqa_short pipeline skips evidence retrieval and full report generation.
+pipeline: vqa_short
+
+# ==================== Perception ====================
+perception:
+  # Disaster type recognition does not require open-vocabulary segmentation.
+  concepts: []
+  
+  # Optional evolution edge settings
+  evolution_min_iou: 0.3
+  evolution_top_k: 1

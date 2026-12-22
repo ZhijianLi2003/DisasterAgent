@@ -1,0 +1,17 @@
+# ==========================================
+# Skill: Road damage assessment (VQA)
+# ==========================================
+name: VQA_disaster_road_evaluate
+description: "Evaluate road damage by pixel ratios (Intact / Flood-submerged / Debris-covered) from pre/post disaster images and provide a concise quantitative answer."
+
+# The vqa_short pipeline skips evidence retrieval and full report generation.
+pipeline: vqa_short
+
+# ==================== Perception ====================
+perception:
+  # An empty list skips spatial_perception because road assessment does not require open-vocabulary segmentation.
+  concepts: []
+
+  # Evolution edge settings
+  evolution_min_iou: 0.3
+  evolution_top_k: 1

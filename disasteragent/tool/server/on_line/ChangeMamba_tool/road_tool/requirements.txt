@@ -1,0 +1,21 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+timm==0.4.12
+triton>=3.4,<3.5
+einops>=0.8,<0.9
+fvcore>=0.1.5
+numpy>=1.26,<3
+Pillow>=10
+opencv-python-headless==4.11.0.86
+pycocotools>=2.0.10
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+pydantic>=2.10,<3
+# Shared CUDA source: ../kernels/selective_scan (setup_tool.py).
+packaging
+ninja
+setuptools
+wheel
+yacs>=0.1.8
+PyYAML>=6

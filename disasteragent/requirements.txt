@@ -1,0 +1,22 @@
+# DisasterAgent
+# Python 3.10
+
+# ==================== Agent Core ====================
+langchain==1.4.0
+langchain-openai==1.6.0
+langgraph==1.2.11
+
+# ==================== Image Processing ====================
+numpy==2.2.6
+pycocotools==2.0.11
+Pillow==12.3.0
+opencv-python==5.0.0.93
+
+# ==================== Configuration ====================
+PyYAML==6.0.3
+
+# ==================== HTTP Client ====================
+requests==2.34.2
+
+# ==================== Type Annotations ====================
+typing_extensions==4.16.0

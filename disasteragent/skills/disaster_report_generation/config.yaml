@@ -1,0 +1,63 @@
+# ==========================================
+# Skill: Disaster report generation
+# ==========================================
+name: disaster_report_generation
+description: "Generate a comprehensive disaster report including: (1) disaster impact assessment on buildings, roads, vegetation, water bodies, and agriculture; (2) recovery recommendations with immediate actions, short-term recovery, and long-term reconstruction plans."
+
+# ==================== Perception ====================
+perception:
+  # Concepts for open-vocabulary segmentation.
+  concepts:
+    - forest or vegetation
+    - water body
+    - farmland
+
+  # Evolution edge settings
+  evolution_min_iou: 0.3
+  evolution_top_k: 1
+
+# ==================== Evidence retrieval ====================
+evidence:
+  # Enable each evidence source independently.
+  enable_experience: true     # Experience evidence from a search over precomputed embeddings
+  enable_grounding: true      # Visual grounding evidence from annotated images generated at runtime
+  enable_changing: true       # Semantic change evidence from reasoning and verification at runtime
+
+  # RAG settings for experience evidence
+  rag:
+    api_url: "http://localhost:8008"  # RAG service URL
+    top_k: 3                          # Number of cases to retrieve
+    timeout: 30                       # Request timeout in seconds
+
+  # Reasoning and verification settings for semantic change evidence
+  semantic_change:
+    max_claims: 10                    # Maximum number of claims
+    confidence_threshold: 0.7         # Minimum confidence for verified claims
+
+# ==================== Generation ====================
+# Each stage can use a different prompt and different fields from historical cases.
+generation:
+  output_stages:
+    - name: disaster_description
+      prompt_section: "generation - description"   # Top-level heading in prompt.md, matched in lowercase
+      experience_fields:
+        include_description: true    # Use disaster descriptions from historical cases.
+        include_advice: false
+      evidence_options:
+        use_grounding: true          # Use visual grounding evidence.
+        use_changing: true           # Use semantic change evidence.
+        use_experience: true         # Use experience evidence.
+      output_key: "description"      # Key for storing this output in the workflow state
+
+    - name: recovery_advice
+      prompt_section: "generation - advice"
+      experience_fields:
+        include_description: false
+        include_advice: true         # Use recovery advice from historical cases.
+      evidence_options:
+        use_grounding: false         # Skip visual grounding evidence.
+        use_changing: false          # Skip semantic change evidence.
+        use_experience: true         # Use experience evidence.
+        use_previous_output: true    # Use the previous stage's disaster report as input.
+        previous_output_key: "description"  # Output key from the previous stage
+      output_key: "advice"

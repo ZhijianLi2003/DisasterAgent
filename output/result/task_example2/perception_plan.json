@@ -1,0 +1,108 @@
+{
+  "plan": [
+    {
+      "step": 1,
+      "tool": "create_stpg",
+      "args": {
+        "pre_image_path": "data/nepal-flooding_00000002_pre_disaster_part2.png",
+        "post_image_path": "data/nepal-flooding_00000002_post_disaster_part2.png"
+      }
+    },
+    {
+      "step": 2,
+      "tool": "spatial_perception",
+      "args": {
+        "image_path": "data/nepal-flooding_00000002_pre_disaster_part2.png",
+        "phase": "pre",
+        "stpg": "$step_1",
+        "concepts": [
+          "forest or vegetation",
+          "water body",
+          "farmland",
+          "road"
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "tool": "spatial_perception",
+      "args": {
+        "image_path": "data/nepal-flooding_00000002_post_disaster_part2.png",
+        "phase": "post",
+        "stpg": "$step_2",
+        "concepts": [
+          "forest or vegetation",
+          "water body",
+          "farmland",
+          "road"
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "tool": "building_assess",
+      "args": {
+        "pre_image_path": "data/nepal-flooding_00000002_pre_disaster_part2.png",
+        "post_image_path": "data/nepal-flooding_00000002_post_disaster_part2.png",
+        "stpg": "$step_3",
+        "damage_scale": "4-level"
+      }
+    },
+    {
+      "step": 5,
+      "tool": "temporal_change_perception",
+      "args": {
+        "stpg": "$step_4",
+        "min_iou": 0.3,
+        "top_k": 1
+      }
+    },
+    {
+      "step": 6,
+      "tool": "disaster_type_recognition",
+      "args": {
+        "pre_image_path": "data/nepal-flooding_00000002_pre_disaster_part2.png",
+        "post_image_path": "data/nepal-flooding_00000002_post_disaster_part2.png",
+        "stpg": "$step_5"
+      }
+    }
+  ],
+  "execution_log": [
+    {
+      "step": 1,
+      "tool": "create_stpg",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 2,
+      "tool": "spatial_perception",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 3,
+      "tool": "spatial_perception",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 4,
+      "tool": "building_assess",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 5,
+      "tool": "temporal_change_perception",
+      "status": "success",
+      "result_type": "STPG"
+    },
+    {
+      "step": 6,
+      "tool": "disaster_type_recognition",
+      "status": "success",
+      "result_type": "STPG"
+    }
+  ]
+}
